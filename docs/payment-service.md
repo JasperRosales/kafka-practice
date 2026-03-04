@@ -275,7 +275,7 @@ The payment service simulates real payment processing with a 2-second delay:
 ```go
 // From payment-service/service/payment_service.go
 func (s *PaymentService) ProcessPayment(event models.OrderCreatedEvent) error {
-    log.Printf("💳 Processing payment for Order ID: %d, Amount: $%.2f",
+log.Printf("Processing payment for Order ID: %d, Amount: $%.2f",
         event.OrderID, event.TotalPrice)
 
     // Simulate payment processing

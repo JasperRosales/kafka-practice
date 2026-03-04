@@ -2,7 +2,7 @@
 
 This is a comprehensive practice project to learn Kafka for asynchronous messaging between microservices.
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────┐
@@ -35,7 +35,7 @@ This is a comprehensive practice project to learn Kafka for asynchronous messagi
 └─────────────────────────┘           └─────────────────────────┘
 ```
 
-## 📚 What You'll Learn
+## What You'll Learn
 
 ### Kafka Fundamentals
 1. **Topics** - Named feed/category for messages
@@ -53,7 +53,7 @@ This is a comprehensive practice project to learn Kafka for asynchronous messagi
 - **Fault Tolerance** - Messages persist until processed
 - **Asynchronous Processing** - Clients don't wait for downstream processing
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Go 1.21+
@@ -96,7 +96,7 @@ go mod tidy
 go run main.go
 ```
 
-## 📡 API Endpoints
+## API Endpoints
 
 ### Order Service (Port 8081)
 
@@ -143,7 +143,7 @@ GET http://localhost:8082/api/v1/payments/1
 GET http://localhost:8082/health
 ```
 
-## 🔄 How It Works (Step by Step)
+## How It Works (Step by Step)
 
 ### 1. Create Order
 ```bash
@@ -203,7 +203,7 @@ curl http://localhost:8082/api/v1/payments
 # Open http://localhost:8080
 ```
 
-## 🧪 Testing the Flow
+## Testing the Flow
 
 ### Test Case 1: Normal Flow
 1. Create order → Order saved with "pending" status
@@ -223,7 +223,7 @@ curl http://localhost:8082/api/v1/payments
 4. Restart Payment Service
 5. Observe it processes missed orders (Kafka retention!)
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 kafka-practice/
@@ -244,7 +244,7 @@ kafka-practice/
     └── payment-service.db      # SQLite database (created on run)
 ```
 
-## 🔧 Configuration
+## Configuration
 
 ### Kafka Connection
 Both services connect to `localhost:9092` by default. To change:
@@ -262,7 +262,7 @@ Default is SQLite file in current directory. To change:
 dbPath := "order-service.db"  // Change this
 ```
 
-## 🛠️ Common Issues
+## Common Issues
 
 ### Kafka Connection Refused
 ```bash
@@ -295,7 +295,7 @@ lsof -i :8081
 # Kill process or change port in main.go
 ```
 
-## 🎓 Learning Exercises
+## Learning Exercises
 
 1. **Add Order Service Consumer**: Modify Order Service to consume `payment.completed` events and auto-update order status to "paid"
 
@@ -309,7 +309,7 @@ lsof -i :8081
 
 6. **Add Authentication**: Add JWT auth between services
 
-## 📖 Further Reading
+## Further Reading
 
 - [Kafka Documentation](https://kafka.apache.org/documentation/)
 - [Kafka Go Client](https://github.com/segmentio/kafka-go)
@@ -317,7 +317,7 @@ lsof -i :8081
 - [GORM Guide](https://gorm.io/docs/)
 - [Event-Driven Architecture](https://martinfowler.com/articles/201701-event-driven.html)
 
-## 🧹 Cleanup
+## Cleanup
 
 ```bash
 # Stop all services
@@ -328,7 +328,7 @@ rm order-service/*.db
 rm payment-service/*.db
 ```
 
-## 📝 License
+## License
 
 MIT License - Feel free to use for learning!
 

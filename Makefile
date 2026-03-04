@@ -186,7 +186,7 @@ help:
 
 push:
 	@echo "$(GREEN)Pushing code to GitHub...$(NC)"
-	git add .
-	git commit -m "$(m)"
-	git push
+	@git add .
+	@git commit -m "$(m)"
+	@git push
 	@echo "$(GREEN)Code pushed successfully!$(NC)"

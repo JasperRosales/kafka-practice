@@ -41,9 +41,9 @@ make run-order
 
 Expected output:
 ```
-✅ Database initialized successfully
-🚀 Starting Order Service on port 8081
-📋 Available endpoints:
+Database initialized successfully
+Starting Order Service on port 8081
+Available endpoints:
    POST   /api/v1/orders          - Create new order
    GET    /api/v1/orders          - List all orders
    GET    /api/v1/orders/:id      - Get order by ID
@@ -60,10 +60,10 @@ make run-payment
 
 Expected output:
 ```
-✅ Database initialized successfully
-🚀 Starting Payment Service on port 8082
-📥 Consuming from Kafka topic: order.created
-📋 Available endpoints:
+Database initialized successfully
+Starting Payment Service on port 8082
+Consuming from Kafka topic: order.created
+Available endpoints:
    GET    /api/v1/payments        - List all payments
    GET    /api/v1/payments/:id    - Get payment by ID
    GET    /health                 - Health check
